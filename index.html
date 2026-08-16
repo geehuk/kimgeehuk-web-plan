@@ -1,199 +1,117 @@
-<meta charset="UTF-8">
+<html lang="ko"><head><script>window["__codeletBootstrap__"]=JSON.parse('{"A":"A","B":"20260814-05-a1b2e7b","C":{"Abril Fatface":"YACgEZbkUVE,0","Alfa Slab One":"YACgEYS9sJU,0","Anton":"YACgEcYqQ-A,0","Archivo":"YAHO2-t-jNE,0","Arial":"YAGyDvJ_4Ts,0","Bebas Neue":"YACgESME5ew,0","Bricolage Grotesque":"YAFyMcdwzpc,0","Canva Sans":"YAFLd8sKbwc,2","Caveat":"YALBs2ploWQ,0","Comic Sans MS":"YAHO2VMiyZo,0","Cormorant Garamond":"YAFdJhX-538,0","Courier New":"YAGzXiGs0_8,0","DM Sans":"YAD1aU3sLnI,0","DM Serif Display":"YAD1aYG82rc,0","Forum":"YACgEcnnqB4,0","Fraunces":"YAEul-FRQw4,0","Georgia":"YAGzXkO0pEM,0","Helvetica Neue":"YAFcf6CtJfI,0","Impact":"YAFcfnjI7Vk,0","Inter":"YAFdJvSyp_k,3","Iowan Old Style":"YAGNIFa8j9o,0","Jacques Francois":"YAHO2a5g66Q,0","JetBrains Mono":"YAFdJksXcAk,0","Libre Baskerville":"YACgEUFdPdA,0","Manrope":"YAHO2b2feC4,0","Merriweather":"YACgEXvHxxs,0","Montserrat":"YADLjI9qxTA,0","Nunito":"YACgEX8C5Gg,0","Oleo Script":"YACgEQQ14jI,0","Phantom Sans":"YAHO2E8Pb88,0","Playfair Display":"YACgEYmuCJE,0","Poppins":"YAFdJjbTu24,1","Press Start 2P":"YAFyGr-8pmQ,0","Quicksand":"YADWjpfPmdk,0","Raleway":"YACgEVg3xZg,0","Segoe UI":"YAHNdRD1Klw,0","Source Sans 3":"YAG4lO1Mj10,0","Spectral":"YAHO2rVUHIM,0","Times New Roman":"YAGzXW3gftg,0","Times":"YAGzXW3gftg,0","Ubuntu":"YACgERDU--Q,0","Work Sans":"YAGXhLOKv44,0","Yellowtail":"YACgEYG4kG4,0","ui-monospace":"YADlN8CFZ8Q,0","ui-sans-serif":"YACkoN-xg4g,0"}}');</script><script src="/_sdk/7949ff62d67710d5.telemetry_sdk.js" integrity="sha512-KIvXA82Di44YY/RH9/63A9MuTuavYgDFG8PfErJn7Wli4K0LAOk+coo/aPXk3+ZNL96nHh9VYD4PE+fLes+laQ=="></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>김지혁 요금제</title>
+<style>
+:root{
+  --blue:#0066cc; --blue2:#0071e3; --ink:#1d1d1f; --muted:#7a7a7a;
+  --white:#fff; --paper:#f5f5f7; --pearl:#fafafc; --line:#e0e0e0;
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Noto Sans KR",sans-serif;color:var(--ink);background:#fff}
+nav{height:44px;background:#000;color:#fff;display:flex;align-items:center;justify-content:center;position:sticky;top:0;z-index:10}
+.nav-inner{width:min(1100px,92%);display:flex;align-items:center;justify-content:space-between;font-size:13px}
+.logo{font-weight:600;letter-spacing:-.2px}.nav-links{display:flex;gap:28px;color:#ddd}
+.nav-links a{color:inherit;text-decoration:none}
+.hero{min-height:620px;background:#fff;display:flex;align-items:center;justify-content:center;text-align:center;padding:90px 24px}
+.eyebrow{font-size:18px;font-weight:600;color:var(--blue);margin-bottom:18px}
+h1{font-size:clamp(48px,7vw,78px);line-height:1.04;letter-spacing:-3px;margin:0 0 22px;font-weight:650}
+.hero p{font-size:22px;line-height:1.45;color:#555;margin:0 auto;max-width:700px}
+.cta{display:inline-block;margin-top:34px;background:var(--blue);color:#fff;text-decoration:none;border-radius:999px;padding:13px 24px;font-size:17px}
+.section{padding:90px 24px}.paper{background:var(--paper)}
+.section-head{text-align:center;max-width:760px;margin:0 auto 52px}
+.section-head h2{font-size:42px;letter-spacing:-1.5px;margin:0 0 12px}
+.section-head p{color:var(--muted);font-size:18px;margin:0}
+.plans{width:min(1180px,94%);margin:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fff;border-radius:20px;padding:34px 30px;min-height:410px;border:1px solid #eee;display:flex;flex-direction:column}
+.card.pro{border:2px solid var(--blue)}
+.badge{font-size:13px;color:var(--blue);font-weight:600;margin-bottom:14px}
+.card h3{font-size:30px;margin:0 0 8px;letter-spacing:-.8px}
+.price{font-size:27px;font-weight:650;margin-bottom:28px}
+.price small{font-size:15px;color:#777;font-weight:400}
+.blank{flex:1;color:#b5b5b5;font-size:15px;border-top:1px solid #eee;padding-top:20px}
+.blank span{display:block;margin:9px 0;height:14px;border-radius:4px;background:#f1f1f1}
+.card button{border:0;background:var(--blue);color:#fff;border-radius:999px;padding:12px 20px;font-size:16px;margin-top:24px}
+.compare{width:min(1180px,94%);margin:auto;background:#fff;border-radius:20px;overflow:hidden;border:1px solid #e7e7e7}
+.compare .row{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;min-height:70px;border-bottom:1px solid #eee}
+.compare .row:last-child{border-bottom:0}.compare .cell{padding:20px 18px;display:flex;align-items:center}
+.compare .head{font-weight:600;background:#fafafa}.compare .head .cell:not(:first-child){justify-content:center}
+.compare .empty{color:transparent}
+.dark{background:#272729;color:#fff;text-align:center;padding:110px 24px}
+.dark h2{font-size:48px;letter-spacing:-2px;margin:0 0 18px}.dark p{color:#ccc;font-size:19px}
+footer{background:var(--paper);padding:55px 24px;text-align:center;color:#777;font-size:13px}
+@media(max-width:800px){.plans{grid-template-columns:1fr}.nav-links{display:none}.compare .row{grid-template-columns:1.6fr 1fr 1fr 1fr;font-size:13px}.compare .cell{padding:14px 9px}}
+</style>
+<script src="/_sdk/eba18683f23e5798.resizing_sdk.js" integrity="sha512-E0UWUllhwPXaNJtjyTKXWKrIE+FruPfFpO4mRmMDP2LI+U9bOizy5npCq6xx/JyWcvSK7D3TFf2wFR2Mha9kbA=="></script><script src="/_sdk/0e8d3a91e1c6f495.data_sdk.js" integrity="sha512-c00oDoGjsMgluCLLEyVl3suwEkgjOGGplVFbsilUoBg4aMKNmsL3mwsc9r0dPn95qiSZyjBousQXgROkAW7p/w=="></script></head>
+<body data-html-import-id="html-import-0" data-template-id="__page-root" style="background: rgb(255, 255, 255);">
+<nav data-html-import-id="html-import-1" data-template-id="nav-0" class="canva-menu" style="background: rgb(0, 0, 0); color: rgb(255, 255, 255);"><div class="nav-inner" data-html-import-id="html-import-2"><div class="logo canva-container" data-html-import-id="html-import-3" data-template-id="div-1" style="color: rgb(255, 255, 255); font-weight: 600;">김지혁</div><div class="nav-links canva-container" data-html-import-id="html-import-4" data-template-id="div-2" style="color: rgb(221, 221, 221);"><a href="#plans" data-html-import-id="html-import-5" data-template-id="a-3" class="canva-link" style="color: rgb(221, 221, 221);">요금제</a><a href="#compare" data-html-import-id="html-import-6" data-template-id="a-4" class="canva-link" style="color: rgb(221, 221, 221);">요금제 비교</a><a href="#info" data-html-import-id="html-import-7" data-template-id="a-5" class="canva-link" style="color: rgb(221, 221, 221);">안내</a></div><div data-html-import-id="html-import-8" data-template-id="div-6" class="canva-container" style="color: rgb(255, 255, 255);">+</div></div></nav>
 
-<div style="width: 1920px; height: 2140.60px; position: relative; background: #08080A; overflow: hidden">
-  <div style="width: 1904.80px; left: 0px; top: 0px; position: absolute; flex-direction: column; justify-content: flex-start; align-items: center; gap: 20px; display: inline-flex">
-    <div style="align-self: stretch; flex-direction: column; justify-content: flex-start; align-items: center; gap: 20px; display: flex">
-      <div style="align-self: stretch; height: 64px; position: relative; background: rgba(8, 8, 10, 0.90); border-bottom: 0.80px #242428 solid; backdrop-filter: blur(8px)">
-        <div style="width: 1200px; height: 63.20px; left: 352.40px; top: 0px; position: absolute">
-          <div style="width: 63.20px; left: 24px; top: 17.20px; position: absolute; color: #F5F5F7; font-size: 20px; font-family: 42dot Sans; font-weight: 700; line-height: 28.80px; word-wrap: break-word">김지혁</div>
-          <div style="width: 134.98px; height: 20px; left: 1041.03px; top: 21.60px; position: absolute">
-            <div style="width: 46.65px; left: 0px; top: 0px; position: absolute; color: #AAAAAA; font-size: 14px; font-family: 42dot Sans; font-weight: 400; line-height: 20.02px; word-wrap: break-word">요금제</div>
-            <div style="width: 76.33px; left: 66.65px; top: 0px; position: absolute; color: #AAAAAA; font-size: 14px; font-family: 42dot Sans; font-weight: 400; line-height: 20.02px; word-wrap: break-word">요금제 비교</div>
-          </div>
-        </div>
-        <div style="width: 163px; left: 1552.50px; top: 22.30px; position: absolute; color: #AAAAAA; font-size: 14px; font-family: 42dot Sans; font-weight: 400; line-height: 20.02px; word-wrap: break-word">요금제 문의 / 구매</div>
-      </div>
-      <div style="align-self: stretch; height: 431.20px; position: relative">
-        <div style="width: 1864.80px; left: 24px; top: 120px; position: absolute; text-align: center; color: #4DA3FF; font-size: 15px; font-family: 42dot Sans; font-weight: 700; line-height: 21.60px; letter-spacing: 1.50px; word-wrap: break-word">지혁 PLANS</div>
-        <div style="width: 1886.90px; left: 24px; top: 159.60px; position: absolute; text-align: center; color: #F5F5F7; font-size: 86px; font-family: 42dot Sans; font-weight: 700; line-height: 124.70px; word-wrap: break-word">김지혁 요금제</div>
-        <div style="width: 1864.80px; left: 24px; top: 302.40px; position: absolute; text-align: center; color: #AAAAAA; font-size: 20px; font-family: 42dot Sans; font-weight: 400; line-height: 28.80px; word-wrap: break-word">나에게 맞는 요금제를 선택하세요.</div>
-      </div>
-      <div style="width: 1260px; height: 622.80px; position: relative">
-        <div style="width: 1212px; height: 482.80px; left: 24px; top: 70px; position: absolute">
-          <div style="width: 389.33px; height: 482.80px; left: 0px; top: 0px; position: absolute; background: #151518; border-radius: 26px; outline: 0.80px #29292E solid; outline-offset: -0.80px">
-            <div style="width: 327.73px; left: 34.80px; top: 34.80px; position: absolute; color: #777777; font-size: 13px; font-family: 42dot Sans; font-weight: 700; line-height: 19.24px; word-wrap: break-word">BASIC</div>
-            <div style="width: 330.23px; left: 34.80px; top: 76px; position: absolute; color: #F5F5F7; font-size: 30px; font-family: 42dot Sans; font-weight: 700; line-height: 44.10px; word-wrap: break-word">김지혁 일반</div>
-            <div style="width: 329.18px; left: 34.80px; top: 132px; position: absolute; color: #F5F5F7; font-size: 27px; font-family: 42dot Sans; font-weight: 700; line-height: 39.15px; word-wrap: break-word">무료</div>
-            <div style="width: 319.73px; height: 190px; left: 34.80px; top: 205.20px; position: absolute; border-top: 0.80px #29292E solid">
-              <div style="width: 327.73px; left: 0px; top: 22.80px; position: absolute; color: #777777; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">한도있는 적은 질문</div>
-              <div style="width: 327.73px; left: 0px; top: 58px; position: absolute; color: #777777; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">아주 느린 처리속도</div>
-              <div style="width: 327.73px; left: 0px; top: 93.20px; position: absolute; color: #777777; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">수동적 사용</div>
-            </div>
-            <div style="width: 319.73px; height: 51.20px; left: 34.80px; top: 396.80px; position: absolute; background: #F5F5F7; border-radius: 999px">
-              <div style="width: 291.73px; height: 23.20px; left: 14px; top: 14px; position: absolute; text-align: center; justify-content: center; display: flex; flex-direction: column; color: #08080A; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 17.60px; word-wrap: break-word">사용하기</div>
-            </div>
-          </div>
-          <div style="width: 389.34px; height: 482.80px; left: 411.33px; top: 0px; position: absolute; background: #151518; border-radius: 26px; outline: 1.60px #4DA3FF solid; outline-offset: -1.60px">
-            <div style="width: 326.14px; left: 35.60px; top: 35.60px; position: absolute; color: #4DA3FF; font-size: 13px; font-family: 42dot Sans; font-weight: 700; line-height: 19.24px; word-wrap: break-word">RECOMMENDED</div>
-            <div style="width: 328.64px; left: 35.60px; top: 76.80px; position: absolute; color: #F5F5F7; font-size: 30px; font-family: 42dot Sans; font-weight: 700; line-height: 44.10px; word-wrap: break-word">김지혁 PRO</div>
-            <div style="width: 327.59px; left: 35.60px; top: 132.80px; position: absolute; color: #F5F5F7; font-size: 27px; font-family: 42dot Sans; font-weight: 700; line-height: 39.15px; word-wrap: break-word">월 5만원</div>
-            <div style="width: 318.14px; height: 190px; left: 35.60px; top: 206px; position: absolute; border-top: 0.80px #29292E solid">
-              <div style="width: 326.14px; left: 0px; top: 22.80px; position: absolute; color: #777777; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">한도없는 프리미엄 질문</div>
-              <div style="width: 326.14px; left: 0px; top: 58px; position: absolute; color: #777777; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">뛰어난 처리속도</div>
-              <div style="width: 326.14px; left: 0px; top: 93.20px; position: absolute; color: #777777; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">5시간 작동</div>
-            </div>
-            <div style="width: 318.14px; height: 51.20px; left: 35.60px; top: 396px; position: absolute; background: #4DA3FF; border-radius: 999px">
-              <div style="width: 290.14px; height: 23.20px; left: 14px; top: 14px; position: absolute; text-align: center; justify-content: center; display: flex; flex-direction: column; color: white; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 17.60px; word-wrap: break-word">구매하기</div>
-            </div>
-          </div>
-          <div style="width: 389.33px; height: 482.80px; left: 822.66px; top: 0px; position: absolute; background: #151518; border-radius: 26px; outline: 0.80px #29292E solid; outline-offset: -0.80px">
-            <div style="width: 327.73px; left: 34.80px; top: 34.80px; position: absolute; color: #777777; font-size: 13px; font-family: 42dot Sans; font-weight: 700; line-height: 19.24px; word-wrap: break-word">PREMIUM</div>
-            <div style="width: 330.23px; left: 34.80px; top: 76px; position: absolute; color: #F5F5F7; font-size: 30px; font-family: 42dot Sans; font-weight: 700; line-height: 44.10px; word-wrap: break-word">김지혁 MAX</div>
-            <div style="width: 329.18px; left: 34.80px; top: 132px; position: absolute; color: #F5F5F7; font-size: 27px; font-family: 42dot Sans; font-weight: 700; line-height: 39.15px; word-wrap: break-word">월 10만원</div>
-            <div style="width: 319.73px; height: 190px; left: 34.80px; top: 205.20px; position: absolute; border-top: 0.80px #29292E solid">
-              <div style="width: 327.73px; left: 0px; top: 22.80px; position: absolute; color: #777777; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">기가막힌 프리미엄 +++++ 질문</div>
-              <div style="width: 327.73px; left: 0px; top: 58px; position: absolute; color: #777777; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">24시간 작동</div>
-              <div style="width: 327.73px; left: 0px; top: 93.20px; position: absolute; color: #777777; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">초스피트 빛의 속도</div>
-            </div>
-            <div style="width: 319.73px; height: 51.20px; left: 34.80px; top: 396.80px; position: absolute; background: #F5F5F7; border-radius: 999px">
-              <div style="width: 291.73px; height: 23.20px; left: 14px; top: 14px; position: absolute; text-align: center; justify-content: center; display: flex; flex-direction: column; color: #08080A; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 17.60px; word-wrap: break-word">구매하기</div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div style="width: 1260px; height: 779.40px; position: relative">
-        <div style="width: 1228.80px; left: 24px; top: 70px; position: absolute; color: #F5F5F7; font-size: 48px; font-family: 42dot Sans; font-weight: 700; line-height: 69.60px; word-wrap: break-word">요금제 비교</div>
-        <div style="width: 1220px; left: 24px; top: 151.60px; position: absolute; color: #888888; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">비교 항목과 내용을 직접 입력하세요.</div>
-        <div style="width: 1212px; height: 499.60px; left: 24px; top: 209.80px; position: absolute; overflow: hidden; border-radius: 22px; outline: 0.80px #29292E solid; outline-offset: -0.80px">
-          <div style="width: 1210.40px; height: 498px; left: 0.80px; top: 0.80px; position: absolute; background: #151518">
-            <div style="width: 1210.40px; height: 67.60px; left: 0px; top: 0px; position: absolute">
-              <div style="width: 1210.40px; height: 67.60px; left: 0px; top: 0px; position: absolute">
-                <div style="width: 338.90px; height: 67.60px; left: 0px; top: 0px; position: absolute; border-bottom: 0.80px #29292E solid">
-                  <div style="left: 20px; top: 22px; position: absolute; color: #F5F5F7; font-size: 16px; font-family: 42dot Sans; font-weight: 700; line-height: 23.20px; word-wrap: break-word">비교 항목</div>
-                </div>
-                <div style="width: 278.73px; height: 67.60px; left: 338.90px; top: 0px; position: absolute; border-bottom: 0.80px #29292E solid">
-                  <div style="left: 124.64px; top: 22px; position: absolute; text-align: center; color: #F5F5F7; font-size: 16px; font-family: 42dot Sans; font-weight: 700; line-height: 23.20px; word-wrap: break-word">일반</div>
-                </div>
-                <div style="width: 296.63px; height: 67.60px; left: 617.63px; top: 0px; position: absolute; border-bottom: 0.80px #29292E solid">
-                  <div style="left: 131.35px; top: 22px; position: absolute; text-align: center; color: #F5F5F7; font-size: 16px; font-family: 42dot Sans; font-weight: 700; line-height: 23.20px; word-wrap: break-word">PRO</div>
-                </div>
-                <div style="width: 296.15px; height: 67.60px; left: 914.25px; top: 0px; position: absolute; border-bottom: 0.80px #29292E solid">
-                  <div style="left: 131.17px; top: 22px; position: absolute; text-align: center; color: #F5F5F7; font-size: 16px; font-family: 42dot Sans; font-weight: 700; line-height: 23.20px; word-wrap: break-word">MAX</div>
-                </div>
-              </div>
-            </div>
-            <div style="width: 1210.40px; left: 0px; top: 67.60px; position: absolute; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: inline-flex">
-              <div style="align-self: stretch; flex-direction: column; justify-content: flex-start; align-items: flex-start; display: flex">
-                <div style="align-self: stretch; height: 86px; position: relative">
-                  <div style="width: 338.90px; height: 86px; left: 0px; top: 0px; position: absolute; border-bottom: 0.80px #29292E solid">
-                    <div style="left: 20px; top: 31.40px; position: absolute; color: #888888; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">윈도우 자동 설치</div>
-                  </div>
-                  <div style="width: 278.73px; height: 86px; left: 338.90px; top: 0px; position: absolute; overflow: hidden; border-bottom: 0.80px #29292E solid">
-                    <div style="left: 134.40px; top: 31.10px; position: absolute; color: #888888; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">X</div>
-                  </div>
-                  <div style="width: 296.63px; height: 86px; left: 617.63px; top: 0px; position: absolute; overflow: hidden; border-bottom: 0.80px #29292E solid">
-                    <div style="left: 113.67px; top: 31.40px; position: absolute; color: #888888; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">O (제한적)</div>
-                  </div>
-                  <div style="width: 296.15px; height: 86px; left: 914.25px; top: 0px; position: absolute; overflow: hidden; border-bottom: 0.80px #29292E solid">
-                    <div style="left: 142.05px; top: 31.10px; position: absolute; color: #888888; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">O</div>
-                  </div>
-                </div>
-                <div style="align-self: stretch; height: 86px; position: relative">
-                  <div style="width: 338.90px; height: 86px; left: 0px; top: 0px; position: absolute; border-bottom: 0.80px #29292E solid">
-                    <div style="left: 20px; top: 31.40px; position: absolute; color: #888888; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">성능 하락</div>
-                  </div>
-                  <div style="width: 278.73px; height: 86px; left: 338.90px; top: 0px; position: absolute; overflow: hidden; border-bottom: 0.80px #29292E solid">
-                    <div style="left: 134.40px; top: 31.10px; position: absolute; color: #888888; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">O</div>
-                  </div>
-                  <div style="width: 296.63px; height: 86px; left: 617.63px; top: 0px; position: absolute; overflow: hidden; border-bottom: 0.80px #29292E solid">
-                    <div style="left: 113.67px; top: 31.40px; position: absolute; color: #888888; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">O (2시간 연속 사용시)</div>
-                  </div>
-                  <div style="width: 296.15px; height: 86px; left: 914.25px; top: 0px; position: absolute; overflow: hidden; border-bottom: 0.80px #29292E solid">
-                    <div style="left: 142.05px; top: 31.10px; position: absolute; color: #888888; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">X</div>
-                  </div>
-                </div>
-                <div style="align-self: stretch; height: 86px; position: relative">
-                  <div style="width: 338.90px; height: 86px; left: 0px; top: 0px; position: absolute; border-bottom: 0.80px #29292E solid">
-                    <div style="left: 20px; top: 31.40px; position: absolute; color: #888888; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">질문 한도</div>
-                  </div>
-                  <div style="width: 278.73px; height: 86px; left: 338.90px; top: 0px; position: absolute; overflow: hidden; border-bottom: 0.80px #29292E solid">
-                    <div style="left: 134.40px; top: 31.10px; position: absolute; color: #888888; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">O</div>
-                  </div>
-                  <div style="width: 296.63px; height: 86px; left: 617.63px; top: 0px; position: absolute; overflow: hidden; border-bottom: 0.80px #29292E solid">
-                    <div style="left: 113.67px; top: 31.40px; position: absolute; color: #888888; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">O (시간당 15질문)</div>
-                  </div>
-                  <div style="width: 296.15px; height: 86px; left: 914.25px; top: 0px; position: absolute; overflow: hidden; border-bottom: 0.80px #29292E solid">
-                    <div style="left: 142.05px; top: 31.10px; position: absolute; color: #888888; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">X</div>
-                  </div>
-                </div>
-                <div style="align-self: stretch; height: 86px; position: relative">
-                  <div style="width: 338.90px; height: 86px; left: 0px; top: 0px; position: absolute; border-bottom: 0.80px #29292E solid">
-                    <div style="left: 20px; top: 31.40px; position: absolute; color: #888888; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">질문 사용량</div>
-                  </div>
-                  <div style="width: 278.73px; height: 86px; left: 338.90px; top: 0px; position: absolute; overflow: hidden; border-bottom: 0.80px #29292E solid">
-                    <div style="left: 134.40px; top: 31.10px; position: absolute; color: #888888; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">30분</div>
-                  </div>
-                  <div style="width: 296.63px; height: 86px; left: 617.63px; top: 0px; position: absolute; overflow: hidden; border-bottom: 0.80px #29292E solid">
-                    <div style="left: 113.67px; top: 31.40px; position: absolute; color: #888888; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">5시간</div>
-                  </div>
-                  <div style="width: 296.15px; height: 86px; left: 914.25px; top: 0px; position: absolute; overflow: hidden; border-bottom: 0.80px #29292E solid">
-                    <div style="left: 142.05px; top: 31.10px; position: absolute; color: #888888; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">24시간</div>
-                  </div>
-                </div>
-                <div style="align-self: stretch; height: 86px; position: relative">
-                  <div style="width: 338.90px; height: 86px; left: 0px; top: 0px; position: absolute; border-bottom: 0.80px #29292E solid">
-                    <div style="left: 20px; top: 31.40px; position: absolute; color: #888888; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">질문 퀄리티</div>
-                  </div>
-                  <div style="width: 278.73px; height: 86px; left: 338.90px; top: 0px; position: absolute; overflow: hidden; border-bottom: 0.80px #29292E solid">
-                    <div style="left: 134.40px; top: 31.10px; position: absolute; color: #888888; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">TRASH</div>
-                  </div>
-                  <div style="width: 296.63px; height: 86px; left: 617.63px; top: 0px; position: absolute; overflow: hidden; border-bottom: 0.80px #29292E solid">
-                    <div style="left: 113.67px; top: 31.40px; position: absolute; color: #888888; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">GOOD</div>
-                  </div>
-                  <div style="width: 296.15px; height: 86px; left: 914.25px; top: 0px; position: absolute; overflow: hidden; border-bottom: 0.80px #29292E solid">
-                    <div style="left: 142.05px; top: 31.10px; position: absolute; color: #888888; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">WONDERFUL</div>
-                  </div>
-                </div>
-                <div style="align-self: stretch; height: 86px; position: relative">
-                  <div style="width: 338.90px; height: 86px; left: 0px; top: 0px; position: absolute; border-bottom: 0.80px #29292E solid">
-                    <div style="left: 20px; top: 31.40px; position: absolute; color: #888888; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">내용</div>
-                  </div>
-                  <div style="width: 278.73px; height: 86px; left: 338.90px; top: 0px; position: absolute; border-bottom: 0.80px #29292E solid"></div>
-                  <div style="width: 296.63px; height: 86px; left: 617.63px; top: 0px; position: absolute; border-bottom: 0.80px #29292E solid"></div>
-                  <div style="width: 296.15px; height: 86px; left: 914.25px; top: 0px; position: absolute; border-bottom: 0.80px #29292E solid"></div>
-                </div>
-                <div style="align-self: stretch; height: 86px; position: relative">
-                  <div style="width: 338.90px; height: 86px; left: 0px; top: 0px; position: absolute; border-bottom: 0.80px #29292E solid">
-                    <div style="left: 20px; top: 31.40px; position: absolute; color: #888888; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">내용</div>
-                  </div>
-                  <div style="width: 278.73px; height: 86px; left: 338.90px; top: 0px; position: absolute; border-bottom: 0.80px #29292E solid"></div>
-                  <div style="width: 296.63px; height: 86px; left: 617.63px; top: 0px; position: absolute; border-bottom: 0.80px #29292E solid"></div>
-                  <div style="width: 296.15px; height: 86px; left: 914.25px; top: 0px; position: absolute; border-bottom: 0.80px #29292E solid"></div>
-                </div>
-                <div style="align-self: stretch; height: 86px; position: relative">
-                  <div style="width: 338.90px; height: 86px; left: 0px; top: 0px; position: absolute; border-bottom: 0.80px #29292E solid">
-                    <div style="left: 20px; top: 31.40px; position: absolute; color: #888888; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">내용</div>
-                  </div>
-                  <div style="width: 278.73px; height: 86px; left: 338.90px; top: 0px; position: absolute; border-bottom: 0.80px #29292E solid"></div>
-                  <div style="width: 296.63px; height: 86px; left: 617.63px; top: 0px; position: absolute; border-bottom: 0.80px #29292E solid"></div>
-                  <div style="width: 296.15px; height: 86px; left: 914.25px; top: 0px; position: absolute; border-bottom: 0.80px #29292E solid"></div>
-                </div>
-                <div style="align-self: stretch; height: 86px; position: relative">
-                  <div style="width: 338.90px; height: 86px; left: 0px; top: 0px; position: absolute; border-bottom: 0.80px #29292E solid">
-                    <div style="left: 20px; top: 31.40px; position: absolute; color: #888888; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">내용</div>
-                  </div>
-                  <div style="width: 278.73px; height: 86px; left: 338.90px; top: 0px; position: absolute; border-bottom: 0.80px #29292E solid"></div>
-                  <div style="width: 296.63px; height: 86px; left: 617.63px; top: 0px; position: absolute; border-bottom: 0.80px #29292E solid"></div>
-                  <div style="width: 296.15px; height: 86px; left: 914.25px; top: 0px; position: absolute; border-bottom: 0.80px #29292E solid"></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div style="align-self: stretch; height: 163.20px; position: relative">
-        <div style="width: 177.08px; left: 873.86px; top: 70px; position: absolute; text-align: center; color: #555555; font-size: 16px; font-family: 42dot Sans; font-weight: 400; line-height: 23.20px; word-wrap: break-word">© 김지혁 · 요금제 안내</div>
-      </div>
-    </div>
+<section class="hero canva-section" data-html-import-id="html-import-9" data-template-id="section-7" style="background: rgb(255, 255, 255);">
+  <div data-html-import-id="html-import-10">
+    <div class="eyebrow canva-container" data-html-import-id="html-import-11" data-template-id="div-8" style="color: rgb(0, 102, 204); font-weight: 600; font-size: 18px;">JIHYUK PLANS</div>
+    <h1 data-html-import-id="html-import-12" data-template-id="h1-9" class="canva-text" style="color: rgb(29, 29, 31); font-weight: 650; font-size: 78px;">김지혁 요금제</h1>
+    <p data-html-import-id="html-import-13" data-template-id="p-10" class="canva-text" style="color: rgb(85, 85, 85); font-size: 22px;">원하는 요금제를 선택하고,
+나에게 맞는 경험을 시작하세요.</p>
+    <a class="cta canva-link" href="#plans" data-html-import-id="html-import-15" data-template-id="a-11" style="background: rgb(0, 102, 204); color: rgb(255, 255, 255); font-size: 17px;">요금제 보기</a>
   </div>
-</div>
+</section>
+
+<section id="plans" class="section paper canva-section" data-html-import-id="html-import-16" data-template-id="section-12" style="background: rgb(245, 245, 247);">
+  <div class="section-head" data-html-import-id="html-import-17"><h2 data-html-import-id="html-import-18" data-template-id="h2-13" class="canva-text" style="color: rgb(29, 29, 31); font-size: 42px;">당신에게 맞는 요금제.</h2><p data-html-import-id="html-import-19" data-template-id="p-14" class="canva-text" style="color: rgb(122, 122, 122); font-size: 18px;">당신의 사용 스타일에 따라 선택하세요.</p></div>
+  <div class="plans" data-html-import-id="html-import-20">
+    <article class="card" data-html-import-id="html-import-21" data-template-id="article-15" style="background: rgb(255, 255, 255);">
+      <div class="badge canva-container" data-html-import-id="html-import-22" data-template-id="div-16" style="color: rgb(0, 102, 204); font-weight: 600; font-size: 13px;">BASIC</div><h3 data-html-import-id="html-import-23" data-template-id="h3-17" class="canva-text" style="color: rgb(29, 29, 31); font-size: 30px;">김지혁 일반</h3><div class="price canva-container" data-html-import-id="html-import-24" data-template-id="div-18" style="color: rgb(29, 29, 31); font-weight: 650; font-size: 27px;">무료</div>
+      <div class="blank canva-container" data-html-import-id="html-import-25" data-template-id="div-19" style="color: rgb(181, 181, 181); font-size: 15px;"><span class="canva-text" style="color: rgb(50, 50, 50); font-weight: bold; background: transparent;">
+  기초적인 질문
+</span><span class="canva-text" style="color: rgb(50, 50, 50); font-weight: bold; background: transparent;">
+  수동적 사용
+</span><span class="canva-text" style="color: rgb(50, 50, 50); font-weight: bold; background: transparent;">
+  아주느린 처리속도
+</span></div>
+      <button data-html-import-id="html-import-30" data-template-id="button-24" class="canva-button" style="background: rgb(0, 102, 204); color: rgb(255, 255, 255); font-size: 16px;">사용하기</button>
+    </article>
+    <article class="card pro" data-html-import-id="html-import-31" data-template-id="article-25" style="background: rgb(255, 255, 255);">
+      <div class="badge canva-container" data-html-import-id="html-import-32" data-template-id="div-26" style="color: rgb(0, 102, 204); font-weight: 600; font-size: 13px;">RECOMMENDED</div><h3 data-html-import-id="html-import-33" data-template-id="h3-27" class="canva-text" style="color: rgb(29, 29, 31); font-size: 30px;">김지혁 PRO</h3><div class="price canva-container" data-html-import-id="html-import-34" data-template-id="div-28" style="color: rgb(29, 29, 31); font-weight: 650; font-size: 27px;">월 5만원</div>
+      <div class="blank canva-container" data-html-import-id="html-import-35" data-template-id="div-29" style="color: rgb(181, 181, 181); font-size: 15px;"><span class="canva-text" style="color: rgb(50, 50, 50); font-weight: bold; background: transparent;">
+  뛰어난 프리미엄 질문
+</span><span class="canva-text" style="color: rgb(50, 50, 50); font-weight: bold; background: transparent;">
+  자동적 사용
+
+</span><span class="canva-text" style="color: rgb(50, 50, 50); font-weight: bold; background: transparent;">
+  뛰어난 처리속도
+</span></div>
+      <button data-html-import-id="html-import-40" data-template-id="button-34" class="canva-button" style="background: rgb(0, 102, 204); color: rgb(255, 255, 255); font-size: 16px;">구독하기</button>
+    </article>
+    <article class="card" data-html-import-id="html-import-41" data-template-id="article-35" style="background: rgb(255, 255, 255);">
+      <div class="badge canva-container" data-html-import-id="html-import-42" data-template-id="div-36" style="color: rgb(0, 102, 204); font-weight: 600; font-size: 13px;">PREMIUM</div><h3 data-html-import-id="html-import-43" data-template-id="h3-37" class="canva-text" style="color: rgb(29, 29, 31); font-size: 30px;">김지혁 MAX</h3><div class="price canva-container" data-html-import-id="html-import-44" data-template-id="div-38" style="color: rgb(29, 29, 31); font-weight: 650; font-size: 27px;">월 10만원</div>
+      <div class="blank canva-container" data-html-import-id="html-import-45" data-template-id="div-39" style="color: rgb(181, 181, 181); font-size: 15px;"><span class="canva-text" style="color: rgb(50, 50, 50); font-weight: bold; background: transparent;">
+  기가막힌 VVVVIP+++++++++++ 질문
+
+</span><span class="canva-text" style="color: rgb(50, 50, 50); font-weight: bold; background: transparent;">
+  24시간 작동
+</span><span class="canva-text" style="color: rgb(50, 50, 50); font-weight: bold; background: transparent;">
+  초초초초초초초초 스피드
+</span></div>
+      <button data-html-import-id="html-import-50" data-template-id="button-44" class="canva-button" style="background: rgb(0, 102, 204); color: rgb(255, 255, 255); font-size: 16px;">구독하기</button>
+    </article>
+  </div>
+</section>
+
+<section id="compare" class="section" data-html-import-id="html-import-51">
+  <div class="section-head" data-html-import-id="html-import-52"><h2 data-html-import-id="html-import-53" data-template-id="h2-45" class="canva-text" style="color: rgb(29, 29, 31); font-size: 42px;">요금제 비교</h2><p data-html-import-id="html-import-54" data-template-id="p-46" class="canva-text" style="color: rgb(122, 122, 122); font-size: 18px;">요금제를 비교하여 살펴보세요.</p></div>
+  <div class="compare canva-container" data-html-import-id="html-import-55" data-template-id="div-47" style="background: rgb(255, 255, 255);">
+    <div class="row head canva-container" data-html-import-id="html-import-56" data-template-id="div-48" style="background: rgb(250, 250, 250); font-weight: 600;"><div class="cell canva-container" data-html-import-id="html-import-57" data-template-id="div-49" style="color: rgb(29, 29, 31);">비교 항목</div><div class="cell canva-container" data-html-import-id="html-import-58" data-template-id="div-50" style="color: rgb(29, 29, 31);">일반</div><div class="cell canva-container" data-html-import-id="html-import-59" data-template-id="div-51" style="color: rgb(29, 29, 31);">PRO</div><div class="cell canva-container" data-html-import-id="html-import-60" data-template-id="div-52" style="color: rgb(29, 29, 31);">MAX</div></div>
+    <div class="row" data-html-import-id="html-import-61"><div class="cell canva-container" data-html-import-id="html-import-62" data-template-id="div-53" style="color: rgb(29, 29, 31);">윈도우 자동설치</div><div class="cell empty canva-container" data-html-import-id="html-import-63" data-template-id="div-54" style="color: rgba(0, 0, 0);">X</div><div class="cell empty canva-container" data-html-import-id="html-import-64" data-template-id="div-55" style="color: rgba(0, 0, 0);">O(제한적)</div><div class="cell empty canva-container" data-html-import-id="html-import-65" data-template-id="div-56" style="color: rgba(0, 0, 0);">O</div></div>
+    <div class="row" data-html-import-id="html-import-66"><div class="cell canva-container" data-html-import-id="html-import-67" data-template-id="div-57" style="color: rgb(29, 29, 31);">성능하락</div><div class="cell empty canva-container" data-html-import-id="html-import-68" data-template-id="div-58" style="color: rgba(0, 0, 0);">O</div><div class="cell empty canva-container" data-html-import-id="html-import-69" data-template-id="div-59" style="color: rgba(0, 0, 0);">O (2시간 연속 사용시)</div><div style="color: rgba(0, 0, 0);" data-template-id="div-60" data-html-import-id="html-import-70" class="cell empty canva-container">    X</div></div>
+    <div class="row" data-html-import-id="html-import-71"><div class="cell canva-container" data-html-import-id="html-import-72" data-template-id="div-61" style="color: rgb(29, 29, 31);">질문한도</div><div class="cell empty canva-container" data-html-import-id="html-import-73" data-template-id="div-62" style="color: rgba(0, 0, 0);">O</div><div class="cell empty canva-container" data-html-import-id="html-import-74" data-template-id="div-63" style="color: rgba(0, 0, 0);">O (시간당 15질문)</div><div class="cell empty canva-container" data-html-import-id="html-import-75" data-template-id="div-64" style="color: rgba(0, 0, 0);">X</div></div>
+    <div class="row" data-html-import-id="html-import-76"><div class="cell canva-container" data-html-import-id="html-import-77" data-template-id="div-65" style="color: rgb(29, 29, 31);">질문 퀄리티</div><div class="cell empty canva-container" data-html-import-id="html-import-78" data-template-id="div-66" style="color: rgba(0, 0, 0);">TRASH</div><div class="cell empty canva-container" data-html-import-id="html-import-79" data-template-id="div-67" style="color: rgba(0, 0, 0);">GOOD</div><div class="cell empty canva-container" data-html-import-id="html-import-80" data-template-id="div-68" style="color: rgba(0, 0, 0);">WONDERFUL</div></div>
+  </div>
+</section>
+
+<section id="info" class="dark canva-section" data-html-import-id="html-import-81" data-template-id="section-69" style="background: rgb(39, 39, 41); color: rgb(255, 255, 255);">
+  <h2 data-html-import-id="html-import-82" data-template-id="h2-70" class="canva-text" style="color: rgb(255, 255, 255); font-size: 48px;">곧 더 많은 요금제가 나옵니다.</h2>
+  <p data-html-import-id="html-import-84" data-template-id="p-71" class="canva-text" style="color: rgb(204, 204, 204); font-size: 19px;">기대하세요.</p>
+</section>
+<footer data-html-import-id="html-import-85" data-template-id="footer-72" class="canva-footer" style="background: rgb(245, 245, 247); color: rgb(119, 119, 119); font-size: 13px;">© 김지혁 · 요금제 안내 페이지</footer>
+
+<script src="/_sdk/a051f9537983733d.editing_sdk.js" integrity="sha512-IWn3eBHnVt7zQ0Rp79J72qSgJoLbskCA9lcfY4retf+5km4LjuhSHpvx+182KCHmEZ6EbJtWqVsybpV8Sd8PQQ=="></script></body></html>
